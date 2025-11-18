@@ -1,0 +1,57 @@
+.task-form {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  
+  .mat-form-field.full-width {
+    width: 100%;
+    .mat-form-field-wrapper {
+      padding-bottom: 8px;
+    }
+  }
+  input.mat-input-element,
+  textarea.mat-input-element {
+    font-size: 16px;
+    padding: 12px 10px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    transition: background-color 0.2s ease;
+
+    &:focus {
+      background-color: #ffffff;
+    }
+  }
+
+  .mat-select-trigger {
+    font-size: 16px;
+    color: #333;
+  }
+
+  button {
+    align-self: flex-start;
+    padding: 12px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #6c63ff, #42a5f5);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 24px;
+    gap: 16px;
+  }
+}
